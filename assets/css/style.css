@@ -1,5 +1,5 @@
 /* Trường Phát Auto – showroom sáng: nền trắng, sàn xám nhạt, xe tách nền nổi trên bóng đổ, một màu nhấn cam */
-:root{--ink:#14171b;--ink2:#4a5058;--mute:#7b818a;--line:#e3e5e8;--floor:#f1f2f4;--acc:#c8461a;--acc2:#a6390f;--r:6px;
+:root{--ink:#14171b;--ink2:#4a5058;--mute:#5f656d;--line:#e3e5e8;--floor:#f1f2f4;--acc:#c8461a;--acc2:#a6390f;--r:6px;
 --fd:"Barlow Condensed",system-ui,sans-serif;--fb:"Be Vietnam Pro",system-ui,sans-serif}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;font:400 15px/1.6 var(--fb);color:var(--ink);background:#fff}
