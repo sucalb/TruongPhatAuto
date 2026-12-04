@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi"><!-- InstanceBegin template="/Templates/oto.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Đặt cọc giữ xe – Trường Phát Auto</title>
+<meta name="description" content="Trường Phát Auto – showroom ô tô mới đa thương hiệu tại Hà Nội. Bảng giá, thông số, tính giá lăn bánh, trả góp và đặt cọc giữ xe online.">
+<!-- InstanceEndEditable -->
+<meta name="theme-color" content="#14171b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="assets/img/favicon.png">
+<!-- InstanceBeginEditable name="head" --><!-- InstanceEndEditable -->
+</head>
+<body>
+<header class="hd"><div class="wrap hd__in">
+  <a class="hd__logo" href="index.html"><img src="assets/img/logo.png" alt="Trường Phát Auto" width="175" height="40"></a>
+  <nav class="nav" aria-label="Dòng xe"><a href="sedan.html">Sedan</a><a href="suv-5-cho.html">SUV 5 chỗ</a><a href="suv-7-cho.html">SUV 7 chỗ</a><a href="mpv.html">MPV gia đình</a><a href="ban-tai.html">Bán tải</a><a href="xe-dien.html">Xe điện</a></nav>
+  <form class="hd__search search" action="tim-kiem.html" method="get" autocomplete="off" role="search">
+    <input id="q" name="q" placeholder="Tìm mẫu xe, hãng…" aria-label="Tìm xe"><button type="submit" aria-label="Tìm"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></svg></button>
+    <div class="suggest" id="suggest"></div>
+  </form>
+  <a class="hd__cart" href="gio-hang.html" aria-label="Xe đã chọn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M14 9l2 2"/></svg><em data-count>0</em></a>
+  <button class="hd__menu" type="button" data-act="menu" aria-label="Mở menu" aria-expanded="false" aria-controls="mnav"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<nav class="mnav" id="mnav" aria-label="Menu điện thoại"><button type="button" data-act="close" aria-label="Đóng">×</button>
+  <a href="index.html">Trang chủ</a><a href="sedan.html">Sedan</a><a href="suv-5-cho.html">SUV 5 chỗ</a><a href="suv-7-cho.html">SUV 7 chỗ</a><a href="mpv.html">MPV gia đình</a><a href="ban-tai.html">Bán tải</a><a href="xe-dien.html">Xe điện</a><a href="tim-kiem.html">Tất cả mẫu xe</a><a href="gio-hang.html">Xe đã chọn (<span data-count>0</span>)</a></nav>
+<!-- InstanceBeginEditable name="content" -->
+<main id="page" data-page="checkout"><div class="wrap"><h1 class="pg">Đặt cọc giữ xe</h1>
+<div class="co"><form id="coForm" novalidate>
+  <fieldset><legend>Người mua</legend>
+    <label>Họ và tên<input name="ten" autocomplete="name" required></label>
+    <label>Số điện thoại<input name="sdt" type="tel" autocomplete="tel" required></label>
+    <label>Email<input name="email" type="email" autocomplete="email"></label>
+    <label>Số CCCD (để làm hợp đồng)<input name="cccd" inputmode="numeric" required></label></fieldset>
+  <fieldset><legend>Nhận xe</legend>
+    <label>Nơi đăng ký xe<select name="tinh" id="tinh"><option value="hn">Hà Nội</option><option value="hcm">TP. Hồ Chí Minh</option><option value="khac">Tỉnh, thành khác</option></select></label>
+    <label class="r"><input type="radio" name="nhan" value="sr" checked> Nhận tại showroom 88 Phạm Hùng</label>
+    <label class="r"><input type="radio" name="nhan" value="nha"> Giao xe tận nhà (miễn phí trong Hà Nội)</label>
+    <label>Địa chỉ<input name="dc" autocomplete="street-address"></label></fieldset>
+  <fieldset><legend>Hình thức mua và nộp cọc</legend>
+    <label class="r"><input type="radio" name="mua" value="tm" checked> Trả thẳng</label>
+    <label class="r"><input type="radio" name="mua" value="vay"> Trả góp qua ngân hàng</label>
+    <label class="r"><input type="radio" name="tt" value="ck" checked> Chuyển khoản tiền cọc</label>
+    <label class="r"><input type="radio" name="tt" value="sr"> Nộp cọc tại showroom trong 48 giờ</label>
+    <label>Ghi chú<textarea name="note" rows="3"></textarea></label></fieldset>
+  <button class="btn btn--big" type="submit">Xác nhận đặt cọc</button>
+</form><aside class="sum" id="sum"></aside></div></div></main>
+<!-- InstanceEndEditable -->
+<footer class="ft"><div class="wrap ft__cols">
+  <div><img class="ft__logo" src="assets/img/logo-trang.png" alt="Trường Phát Auto" width="175" height="40">
+    <p>Đại lý đa thương hiệu: Toyota, Honda, Hyundai, Kia, Mazda, Ford, Mitsubishi, Suzuki, Isuzu, VinFast, BYD. Xe mới, đủ màu, giao xe tận nhà trong khu vực Hà Nội.</p></div>
+  <div><h4>Dòng xe</h4><ul><li><a href="sedan.html">Sedan</a></li><li><a href="suv-5-cho.html">SUV 5 chỗ</a></li><li><a href="suv-7-cho.html">SUV 7 chỗ</a></li><li><a href="mpv.html">MPV gia đình</a></li><li><a href="ban-tai.html">Bán tải</a></li><li><a href="xe-dien.html">Xe điện</a></li></ul></div>
+  <div><h4>Mua xe</h4><ul><li><a href="tim-kiem.html">Tất cả mẫu xe</a></li><li><a href="gio-hang.html">Xe đã chọn</a></li><li><a href="thanh-toan.html">Đặt cọc</a></li><li><a href="nguon-anh.html">Nguồn ảnh</a></li></ul></div>
+  <div><h4>Showroom</h4><ul><li>Số 88 Phạm Hùng, Nam Từ Liêm, Hà Nội</li><li>Hotline: <a href="tel:0988231423">0988 23 14 23</a></li><li>8:00 – 19:00, cả Chủ nhật</li></ul></div>
+</div><div class="ft__bot"><div class="wrap">© 2026 Trường Phát Auto · Bài tập lớn Thiết kế và triển khai website TMĐT-EC21, đề 2314 · Giá trên web là giá niêm yết tham khảo</div></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/shop.js"></script>
+</body>
+<!-- InstanceEnd --></html>
