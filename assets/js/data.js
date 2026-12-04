@@ -82,7 +82,7 @@ window.TP = {
      "hex": "#9e1b1b"
     }
    ],
-   "anh": "assets/img/xe/vios.png"
+   "anh": "assets/img/xe/vios.webp"
   },
   {
    "ma": "city",
@@ -127,7 +127,7 @@ window.TP = {
      "hex": "#6b6e73"
     }
    ],
-   "anh": "assets/img/xe/city.png"
+   "anh": "assets/img/xe/city.webp"
   },
   {
    "ma": "accent",
@@ -172,7 +172,7 @@ window.TP = {
      "hex": "#1f3d6b"
     }
    ],
-   "anh": "assets/img/xe/accent.png"
+   "anh": "assets/img/xe/accent.webp"
   },
   {
    "ma": "mazda3",
@@ -217,7 +217,7 @@ window.TP = {
      "hex": "#16171a"
     }
    ],
-   "anh": "assets/img/xe/mazda3.png"
+   "anh": "assets/img/xe/mazda3.webp"
   },
   {
    "ma": "civic",
@@ -262,7 +262,7 @@ window.TP = {
      "hex": "#9e1b1b"
     }
    ],
-   "anh": "assets/img/xe/civic.png"
+   "anh": "assets/img/xe/civic.webp"
   },
   {
    "ma": "camry",
@@ -303,7 +303,7 @@ window.TP = {
      "hex": "#6b6e73"
     }
    ],
-   "anh": "assets/img/xe/camry.png"
+   "anh": "assets/img/xe/camry.webp"
   },
   {
    "ma": "k3",
@@ -344,7 +344,7 @@ window.TP = {
      "hex": "#16171a"
     }
    ],
-   "anh": "assets/img/xe/k3.png"
+   "anh": "assets/img/xe/k3.webp"
   },
   {
    "ma": "ccross",
@@ -385,7 +385,7 @@ window.TP = {
      "hex": "#6b6e73"
     }
    ],
-   "anh": "assets/img/xe/ccross.png"
+   "anh": "assets/img/xe/ccross.webp"
   },
   {
    "ma": "cx5",
@@ -430,7 +430,7 @@ window.TP = {
      "hex": "#16171a"
     }
    ],
-   "anh": "assets/img/xe/cx5.png"
+   "anh": "assets/img/xe/cx5.webp"
   },
   {
    "ma": "tucson",
@@ -471,7 +471,7 @@ window.TP = {
      "hex": "#6b6e73"
     }
    ],
-   "anh": "assets/img/xe/tucson.png"
+   "anh": "assets/img/xe/tucson.webp"
   },
   {
    "ma": "crv",
@@ -516,7 +516,7 @@ window.TP = {
      "hex": "#1f3d6b"
     }
    ],
-   "anh": "assets/img/xe/crv.png"
+   "anh": "assets/img/xe/crv.webp"
   },
   {
    "ma": "seltos",
@@ -557,7 +557,7 @@ window.TP = {
      "hex": "#16171a"
     }
    ],
-   "anh": "assets/img/xe/seltos.png"
+   "anh": "assets/img/xe/seltos.webp"
   },
   {
    "ma": "creta",
@@ -598,7 +598,7 @@ window.TP = {
      "hex": "#6b6e73"
     }
    ],
-   "anh": "assets/img/xe/creta.png"
+   "anh": "assets/img/xe/creta.webp"
   },
   {
    "ma": "fortuner",
@@ -635,7 +635,7 @@ window.TP = {
      "hex": "#6b6e73"
     }
    ],
-   "anh": "assets/img/xe/fortuner.png"
+   "anh": "assets/img/xe/fortuner.webp"
   },
   {
    "ma": "everest",
@@ -676,7 +676,7 @@ window.TP = {
      "hex": "#6b6e73"
     }
    ],
-   "anh": "assets/img/xe/everest.png"
+   "anh": "assets/img/xe/everest.webp"
   },
   {
    "ma": "santafe",
@@ -717,7 +717,7 @@ window.TP = {
      "hex": "#6b6e73"
     }
    ],
-   "anh": "assets/img/xe/santafe.png"
+   "anh": "assets/img/xe/santafe.webp"
   },
   {
    "ma": "sorento",
@@ -758,7 +758,7 @@ window.TP = {
      "hex": "#6b6e73"
     }
    ],
-   "anh": "assets/img/xe/sorento.png"
+   "anh": "assets/img/xe/sorento.webp"
   },
   {
    "ma": "xpander",
@@ -807,7 +807,7 @@ window.TP = {
      "hex": "#1f3d6b"
     }
    ],
-   "anh": "assets/img/xe/xpander.png"
+   "anh": "assets/img/xe/xpander.webp"
   },
   {
    "ma": "innova",
@@ -844,7 +844,7 @@ window.TP = {
      "hex": "#6b6e73"
     }
    ],
-   "anh": "assets/img/xe/innova.png"
+   "anh": "assets/img/xe/innova.webp"
   },
   {
    "ma": "carnival",
@@ -885,7 +885,7 @@ window.TP = {
      "hex": "#6b6e73"
     }
    ],
-   "anh": "assets/img/xe/carnival.png"
+   "anh": "assets/img/xe/carnival.webp"
   },
   {
    "ma": "xl7",
@@ -922,7 +922,7 @@ window.TP = {
      "hex": "#9e1b1b"
     }
    ],
-   "anh": "assets/img/xe/xl7.png"
+   "anh": "assets/img/xe/xl7.webp"
   },
   {
    "ma": "veloz",
@@ -959,7 +959,7 @@ window.TP = {
      "hex": "#9e1b1b"
     }
    ],
-   "anh": "assets/img/xe/veloz.png"
+   "anh": "assets/img/xe/veloz.webp"
   },
   {
    "ma": "ranger",
@@ -1004,7 +1004,7 @@ window.TP = {
      "hex": "#16171a"
     }
    ],
-   "anh": "assets/img/xe/ranger.png"
+   "anh": "assets/img/xe/ranger.webp"
   },
   {
    "ma": "hilux",
@@ -1041,7 +1041,7 @@ window.TP = {
      "hex": "#6b6e73"
     }
    ],
-   "anh": "assets/img/xe/hilux.png"
+   "anh": "assets/img/xe/hilux.webp"
   },
   {
    "ma": "triton",
@@ -1082,7 +1082,7 @@ window.TP = {
      "hex": "#6b6e73"
     }
    ],
-   "anh": "assets/img/xe/triton.png"
+   "anh": "assets/img/xe/triton.webp"
   },
   {
    "ma": "dmax",
@@ -1119,7 +1119,7 @@ window.TP = {
      "hex": "#6b6e73"
     }
    ],
-   "anh": "assets/img/xe/dmax.png"
+   "anh": "assets/img/xe/dmax.webp"
   },
   {
    "ma": "vf5",
@@ -1156,7 +1156,7 @@ window.TP = {
      "hex": "#16171a"
     }
    ],
-   "anh": "assets/img/xe/vf5.png"
+   "anh": "assets/img/xe/vf5.webp"
   },
   {
    "ma": "vf6",
@@ -1197,7 +1197,7 @@ window.TP = {
      "hex": "#16171a"
     }
    ],
-   "anh": "assets/img/xe/vf6.png"
+   "anh": "assets/img/xe/vf6.webp"
   },
   {
    "ma": "vf8",
@@ -1238,7 +1238,7 @@ window.TP = {
      "hex": "#6b6e73"
     }
    ],
-   "anh": "assets/img/xe/vf8.png"
+   "anh": "assets/img/xe/vf8.webp"
   },
   {
    "ma": "vf9",
@@ -1275,7 +1275,7 @@ window.TP = {
      "hex": "#6b6e73"
     }
    ],
-   "anh": "assets/img/xe/vf9.png"
+   "anh": "assets/img/xe/vf9.webp"
   },
   {
    "ma": "atto3",
@@ -1312,7 +1312,7 @@ window.TP = {
      "hex": "#1f3d6b"
     }
    ],
-   "anh": "assets/img/xe/atto3.png"
+   "anh": "assets/img/xe/atto3.webp"
   },
   {
    "ma": "seal",
@@ -1353,7 +1353,7 @@ window.TP = {
      "hex": "#1f3d6b"
     }
    ],
-   "anh": "assets/img/xe/seal.png"
+   "anh": "assets/img/xe/seal.webp"
   }
  ]
 };
